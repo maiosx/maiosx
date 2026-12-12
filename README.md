@@ -8,9 +8,8 @@
 - 🖥️ PC Setup
   - Windows 11
   - macOS Tahoe
-  - Omarchy
 - 💻 Notebook
-  - Mavericks
+  - Cutefish
     
 - 📱 Phones
   - iPhone 17e
