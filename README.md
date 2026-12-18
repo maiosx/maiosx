@@ -1,4 +1,4 @@
-<img width="1280" height="720" alt="grok-image-5b9d81d3-d833-4f5c-8734-193cf2cb7973" src="https://github.com/user-attachments/assets/23352b7f-a83b-4a53-b69e-a8ffbf2abcd2" />
+<img width="1920" height="1080" alt="ever-wanted-shinjis-iconic-chair-pose-as-a-desktop-bg-well-v0-ji7og7e5mmfa1" src="https://github.com/user-attachments/assets/0a0046a6-2fda-40d2-a47b-03664fc2c72f" />
 
 ### 🧑‍💻 Dev Section
 
