@@ -16,5 +16,5 @@
 
 #### Chrome Extensions/ Web
 - [Jump](https://github.com/maiosx/Jump) - Alt + Q tab switcher, doesn't feature a new tab page
-- [XTimelineFollowers](https://github.com/maiosx/XTimelineFollowers) View how many followers a user has on X while scrolling your timeline
-- [maiOSX Snow Leopard](https://github.com/maiosx/Snow-Leopard) The world's most advanced Operating System theme for Tumblr Inc.
+- [XTimelineFollowers](https://github.com/maiosx/XTimelineFollowers) - View how many followers a user has on X while scrolling your timeline
+- [maiOSX Snow Leopard](https://github.com/maiosx/Snow-Leopard) - The world's most advanced Operating System theme for Tumblr Inc.
